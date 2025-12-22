@@ -8,9 +8,11 @@ const Events = () => {
   const [authCode] = useGetCode();
   const [topArtists, setTopArtists] = useState([]);
   const [events, setEvents] = useState([]);
+  const [isLoading, setIsLoading] = useState(false);
 
   const handleLogin = async () => {
     if (authCode) {
+      setIsLoading(true);
       const events = await getEvents(authCode);
       setEvents(events);
       console.log("Events: ", events);
@@ -18,8 +20,10 @@ const Events = () => {
       const artists = await getTopArtists(authCode);
       setTopArtists(artists);
       console.log("Artists: ", artists);
+      setIsLoading(false);
     } else {
       console.log("No auth code found");
+      setIsLoading(false);
     }
   };
 
@@ -82,12 +86,17 @@ const Events = () => {
       <div className={styles.loginContainer}>
         <div className={styles.formContainer}>
           <div>
-            {authCode && (
+            {isLoading && (
+              <button className={styles.submit}>
+                <div className={styles.loader}></div>
+              </button>
+            )}
+            {!isLoading && authCode && (
               <button className={styles.submit} onClick={() => handleLogin()}>
                 Click to Get Events Now!
               </button>
             )}
-            {!authCode && (
+            {!isLoading && !authCode && (
               <button
                 className={styles.submit}
                 onClick={() => getAuthSpotify()}

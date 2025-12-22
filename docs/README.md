@@ -19,7 +19,7 @@ Our API can be found at https://github.com/justinxu2014/inst377-final-project-ap
 
 1. Install dependencies using `npm` command.
 2. Create a .env file in the root directory with the following variables.
-    ```json
+    ```bash
     VITE_API_URL="Your API URL"
     VITE_SPOTIFY_CLIENT_ID ="Your Spotify Client ID"
     VITE_SPOTIFY_URI="Your Spotify URI"

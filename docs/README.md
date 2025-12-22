@@ -24,8 +24,8 @@ Our API can be found at https://github.com/justinxu2014/inst377-final-project-ap
     VITE_SPOTIFY_CLIENT_ID ="Your Spotify Client ID"
     VITE_SPOTIFY_URI="Your Spotify URI"
     ```
-2. Start development server using `npm run dev-host` command.
-3. View app in browser on http://127.0.0.1:5173 or at the specified url.
+3. Start development server using `npm run dev-host` command.
+4. View app in browser on http://127.0.0.1:5173 or at the specified url.
 
 ## Deployment
 

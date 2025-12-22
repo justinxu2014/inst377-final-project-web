@@ -19,7 +19,7 @@
     .intro {
       background: #333333;
       padding: 40px;
-      border-radius: 20px;      
+      border-radius: 20px;
     }
 
     .title {
@@ -29,6 +29,14 @@
       letter-spacing: -0.01em;
       margin-bottom: 20px;
     }
-  }
 
+    .carousel {
+      margin-bottom: 20px;
+
+      img {
+        width: 1000px;
+        height: 500px;
+      }
+    }
+  }
 }

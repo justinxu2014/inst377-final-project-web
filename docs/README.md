@@ -50,10 +50,13 @@ It correctly bundles React in production mode and optimizes the build for the be
 
 Runs the build in the dist folder
 
+## Known Bugs and Roadmap
 
+### Ticketmaster API Rate limits
+Currently the Ticketmaster API only permits 5000 requests per day. This number once reached, will limit the functionality of our application for 24 hrs. 
 
+### Lack of Rate Limiting For Our Own API
+Currently there is no logic built in to prevent spamming the "Get Events" button. This can lead to large quantities of API calls. Please don't test this. 
 
-
-
-
-
+### Unconfigured ESlint
+Currently ESlint is not fully configured in this project which may lead to syntax errors slipping through the cracks. This will be added in a future patch.

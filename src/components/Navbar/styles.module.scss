@@ -92,7 +92,7 @@
 }
 
 .navLinks {
-  display: none;
+  display: flex;
   margin-left: 1.5rem;
   gap: 1rem;
 }
@@ -113,12 +113,6 @@
     background-color: rgba(2, 6, 23, 0.5);
     color: white;
   }
-}
-
-/* Mobile menu */
-.mobileMenu {
-  display: block;
-  padding: 0.5rem;
 }
 
 .dropdown {
@@ -195,17 +189,6 @@
 
 /* Responsive */
 @media (min-width: 640px) {
-  .mobileToggle {
-    display: none;
-  }
-
-  .navLinks {
-    display: flex;
-  }
-
-  .mobileMenu {
-    display: none;
-  }
   .navRight {
     position: static;
     padding-right: 0;

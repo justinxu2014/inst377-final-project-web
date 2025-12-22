@@ -11,7 +11,7 @@ You can find our deployed application here: https://inst-377-final-project-xi.ve
 This is a 2 part application with a separate repository for frontend and backend.
 
 Our API can be found at https://github.com/justinxu2014/inst377-final-project-api.\
-\
+
 
 # Developers Manual
 

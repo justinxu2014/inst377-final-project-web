@@ -18,6 +18,12 @@ Our API can be found at https://github.com/justinxu2014/inst377-final-project-ap
 ## Local Development
 
 1. Install dependencies using `npm` command.
+2. Create a .env file in the root directory with the following variables.
+    ```json
+    VITE_API_URL="Your API URL"
+    VITE_SPOTIFY_CLIENT_ID ="Your Spotify Client ID"
+    VITE_SPOTIFY_URI="Your Spotify URI"
+    ```
 2. Start development server using `npm run dev-host` command.
 3. View app in browser on http://127.0.0.1:5173 or at the specified url.
 

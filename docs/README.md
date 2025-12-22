@@ -4,13 +4,13 @@ We integrate Spotify and Ticketmaster to allow you to automatically retrieve eve
 
 Our app is build for modern browsers only and has limited mobile support at the time of release.
 
-You can find our deployed application here: https://inst-377-final-project-xi.vercel.app/
+You can find our deployed application here: https://inst-377-final-project-xi.vercel.app
 
 ## API
 
 This is a 2 part application with a separate repository for frontend and backend.
 
-Our API can be found at https://github.com/justinxu2014/inst377-final-project-api.\
+Our API can be found at https://github.com/justinxu2014/inst377-final-project-api.
 
 
 # Developers Manual

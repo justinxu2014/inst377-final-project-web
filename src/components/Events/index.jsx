@@ -11,9 +11,9 @@ const Events = () => {
 
   const handleLogin = async () => {
     if (authCode) {
-      // const events = await getEvents(authCode);
-      // setEvents(events);
-      // console.log("Events: ", events);
+      const events = await getEvents(authCode);
+      setEvents(events);
+      console.log("Events: ", events);
 
       const artists = await getTopArtists(authCode);
       setTopArtists(artists);
@@ -25,7 +25,24 @@ const Events = () => {
 
   return (
     <div className={styles.container}>
+      {events.length < 1 && topArtists.length < 1 && <h1>Instructions</h1>}
       <div className={styles.header}>
+        {events.length < 1 && topArtists.length < 1 && (
+          <div className={styles.instructionsContainer}>
+            <p>
+              Our app uses your Spotify most liked artists to find the most
+              recent ticketmaster events. We do not store any personal data.
+            </p>
+            <div className={styles.listContainer}>
+              <ol>
+                <li>Click the Sign in button to sign in to Spotify. </li>
+                <li>
+                  Click the Get Events button to get event data from our API
+                </li>
+              </ol>
+            </div>
+          </div>
+        )}
         {events.length > 1 && (
           <div className={styles.eventsContainer}>
             <div className={styles.title}>Events</div>
@@ -34,7 +51,8 @@ const Events = () => {
                 <div>Event: {event?.name} </div>
                 <div>Artist: {event?._embedded?.attractions[0].name}</div>
                 <div>
-                  {event?.dates?.start?.localDate} {event?.dates?.start?.localTime}
+                  {event?.dates?.start?.localDate}{" "}
+                  {event?.dates?.start?.localTime}
                 </div>
                 <div>Location: {event?._embedded?.venues[0].name}</div>
                 <div>Status: {event?.dates?.status?.code}</div>
@@ -52,9 +70,10 @@ const Events = () => {
             <div className={styles.title}>Your Top Artists</div>
             {topArtists.map((artist) => (
               <div className={styles.eventCard}>
-                <div className={styles.artistRow}><img src={artist?.images[0].url}></img>
-                <div>{artist?.name} </div></div>
-                
+                <div className={styles.artistRow}>
+                  <img src={artist?.images[0].url}></img>
+                  <div>{artist?.name} </div>
+                </div>
               </div>
             ))}
           </div>

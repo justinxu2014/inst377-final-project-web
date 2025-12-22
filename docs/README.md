@@ -7,19 +7,22 @@ Our app is build for modern browsers only and has limited mobile support at the 
 You can find our deployed application here: https://inst-377-final-project-xi.vercel.app/
 
 ## API
+
 This is a 2 part application with a separate repository for frontend and backend.
 
-Our API can be found at https://github.com/justinxu2014/inst377-final-project-api.\ 
+Our API can be found at https://github.com/justinxu2014/inst377-final-project-api.\
 \
 
- 
-# Developers Manual 
-## Local Development 
+# Developers Manual
+
+## Local Development
+
 1. Install dependencies using `npm` command.
 2. Start development server using `npm run dev-host` command.
 3. View app in browser on http://127.0.0.1:5173 or at the specified url.
 
 ## Deployment
+
 1. Create optimized production build using `npm run build` command
 2. Serve the dist folder on your deployment platform of choice.
 
@@ -55,10 +58,13 @@ Runs the build in the dist folder
 ## Known Bugs and Roadmap
 
 ### Ticketmaster API Rate limits
-Currently the Ticketmaster API only permits 5000 requests per day. This number once reached, will limit the functionality of our application for 24 hrs. 
+
+Currently the Ticketmaster API only permits 5000 requests per day. This number once reached, will limit the functionality of our application for 24 hrs.
 
 ### Lack of Rate Limiting For Our Own API
-Currently there is no logic built in to prevent spamming the "Get Events" button. This can lead to large quantities of API calls. Please don't test this. 
+
+Currently there is no logic built in to prevent spamming the "Get Events" button. This can lead to large quantities of API calls. Please don't test this.
 
 ### Unconfigured ESlint
+
 Currently ESlint is not fully configured in this project which may lead to syntax errors slipping through the cracks. This will be added in a future patch.

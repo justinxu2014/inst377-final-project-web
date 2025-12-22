@@ -11,21 +11,33 @@ let router = createBrowserRouter([
   {
     path: "/",
     Component: App,
-    children: [{ index: true, element: <Home />}, {path: "Events", element: <Events />}, {path: "about", element: <About /> }]
+    children: [
+      { index: true, element: <Home /> },
+      { path: "Events", element: <Events /> },
+      { path: "about", element: <About /> },
+    ],
   },
   {
     path: "/callback",
     Component: App,
-    children: [{ index: true, element: <Home />},  {path: "Events", element: <Events />}, {path: "about", element: <About /> }]
-  },{
+    children: [
+      { index: true, element: <Home /> },
+      { path: "Events", element: <Events /> },
+      { path: "about", element: <About /> },
+    ],
+  },
+  {
     path: "/events",
     Component: App,
-    children: [{ index: true, element:  <Events />},  {path: "callback", element: <Events />}]
+    children: [
+      { index: true, element: <Events /> },
+      { path: "callback", element: <Events /> },
+    ],
   },
 ]);
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <RouterProvider router={router} />
-  </StrictMode>
+  </StrictMode>,
 );

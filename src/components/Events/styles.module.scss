@@ -6,6 +6,10 @@
 
   box-sizing: border-box;
 
+  h1 {
+    text-align: center;
+  }
+
   .header {
     display: flex;
     margin-right: auto;
@@ -13,6 +17,31 @@
     margin-left: auto;
     margin-right: auto;
     text-align: center;
+
+    .instructionsContainer {
+      background: #333333;
+      border-radius: 20px;
+      padding: 20px 50px;
+
+      .listContainer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 40px 0 40px;
+        border-radius: 20px;
+      }
+    }
+
+    .listContainer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #333333;
+    }
+
+    ol {
+      text-align: start;
+    }
 
     .title {
       margin-top: 2.5rem;
@@ -111,7 +140,7 @@
       color: #9ca3af;
 
       a {
-        margin-left: 5px
+        margin-left: 5px;
       }
     }
   }
@@ -125,9 +154,9 @@
     overflow: scroll;
 
     .title {
-      color: #E6E6E6;
+      color: #e6e6e6;
       font-weight: 600;
-      letter-spacing: -.0.01em;
+      letter-spacing: -0.01em;
       line-height: 1.25;
     }
     .eventCard {
@@ -141,22 +170,20 @@
       img {
         width: 150px;
         border-radius: 10px;
-        margin-right: 10px
-    
+        margin-right: 10px;
       }
-
     }
 
     a {
       color: #4da3ff;
       &:hover {
-        color: #6BB5FF
+        color: #6bb5ff;
       }
       &:active {
-        color: #2F8BFF
+        color: #2f8bff;
       }
       &:visited {
-        color: #6BB5FF
+        color: #6bb5ff;
       }
     }
   }

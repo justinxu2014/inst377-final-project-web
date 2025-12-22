@@ -9,9 +9,7 @@ const Home = () => {
   return (
     <div className={styles.container}>
       <div className={styles.header}>
-        <h1 className={styles.title}>
-          Ticketify
-        </h1>
+        <h1 className={styles.title}>Ticketify</h1>
         <div className={styles.carousel}>
           <Splide
             options={{
@@ -20,22 +18,13 @@ const Home = () => {
             }}
           >
             <SplideSlide>
-              <img
-                src={cityOne}
-                alt="Image 1"
-              />
+              <img src={cityOne} alt="Image 1" />
             </SplideSlide>
             <SplideSlide>
-              <img
-                src={cityTwo}
-                alt="Image 2"
-              />
+              <img src={cityTwo} alt="Image 2" />
             </SplideSlide>
-             <SplideSlide>
-              <img
-                src={cityThree}
-                alt="Image 3"
-              />
+            <SplideSlide>
+              <img src={cityThree} alt="Image 3" />
             </SplideSlide>
           </Splide>
         </div>

@@ -1,8 +1,7 @@
-.app-container{
+.app-container {
   width: 100svw;
   height: 100svh;
   max-height: 100svh;
   margin: 0;
   overflow: scroll;
 }
-

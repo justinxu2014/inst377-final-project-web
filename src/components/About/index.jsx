@@ -40,7 +40,7 @@ const Home = () => {
             </p>
           </div>
         </div>
-                 <div className={styles.logosContainer}>
+        <div className={styles.logosContainer}>
           <img src={spotifyLogo} />
           <img src={ticketmasterLogo} />
         </div>

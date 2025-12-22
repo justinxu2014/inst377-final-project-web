@@ -21,14 +21,12 @@
       justify-content: center;
       margin-top: 50px;
 
-       img {
+      img {
         width: 500px;
         height: 250x;
         margin-right: 20px;
       }
     }
-
-   
 
     h1 {
       text-align: center;
@@ -37,7 +35,7 @@
     .intro {
       background: #333333;
       padding: 40px;
-      border-radius: 20px;      
+      border-radius: 20px;
     }
 
     .title {
@@ -49,5 +47,4 @@
       text-align: center;
     }
   }
-
 }

@@ -23,14 +23,15 @@ export const generateCodeChallenge = async () => {
   const hashed = await sha256(codeVerifier);
   const codeChallenge = base64encode(hashed);
   return { codeVerifier, codeChallenge };
-}
+};
 
 export const getAuthSpotify = async () => {
   const { codeVerifier, codeChallenge } = await generateCodeChallenge();
   const clientId = import.meta.env.VITE_SPOTIFY_CLIENT_ID;
   const redirectUri = import.meta.env.VITE_SPOTIFY_URI;
 
-  const scope = "playlist-read-private playlist-read-collaborative user-library-read user-top-read";
+  const scope =
+    "playlist-read-private playlist-read-collaborative user-library-read user-top-read";
   const authUrl = new URL("https://accounts.spotify.com/authorize");
 
   window.localStorage.setItem("code_verifier", codeVerifier);
@@ -50,6 +51,6 @@ export const getAuthSpotify = async () => {
 
 export const getCodeFromUrl = () => {
   const urlParams = new URLSearchParams(window.location.search);
-  let code = urlParams.get('code');
+  let code = urlParams.get("code");
   return code;
-}
+};

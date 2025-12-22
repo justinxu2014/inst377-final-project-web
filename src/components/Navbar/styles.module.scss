@@ -206,7 +206,11 @@
   .mobileMenu {
     display: none;
   }
-  .navRight { position: static; padding-right: 0; margin-left: 1.5rem; }
+  .navRight {
+    position: static;
+    padding-right: 0;
+    margin-left: 1.5rem;
+  }
 
   .navbarContainer {
     padding: 0 1.5rem;

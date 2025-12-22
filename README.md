@@ -2,10 +2,58 @@
 
 We integrate Spotify and Ticketmaster to allow you to automatically retrieve events based on your most liked artists.
 
-## React Compiler
+Our app is build for modern browsers only and has limited mobile support at the time of release.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## API
+This is a 2 part application with a separate repository for frontend and backend.
 
-## Expanding the ESLint configuration
+Our API can be found at https://github.com/justinxu2014/inst377-final-project-api.\ 
+\
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ 
+# Developers Manual 
+## Local Development 
+1. Install dependencies using `npm` command.
+2. Start development server using `npm run dev-host` command.
+3. View app in browser on http://127.0.0.1:5173 or at the specified url.
+
+## Deployment
+1. Create optimized production build using `npm run build` command
+2. Serve the dist folder on your deployment platform of choice.
+
+## Available Scripts
+
+In the project directory, you can run:
+
+### `npm run dev`
+
+Runs the app in the development mode.\
+Open [http://localhost:5173](http://localhost:5173) to view it in the browser.
+
+The page will reload if you make edits.\
+You will also see any lint errors in the console.
+
+### `npm run dev-host`
+
+Runs the app in the development mode.\
+Open [http://127.0.0.1:5173](http://127.0.0.1:5173) to view it in the browser.
+
+The page will reload if you make edits.\
+You will also see any lint errors in the console.
+
+### `npm run build`
+
+Builds the app for production to the `dist` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
+
+### `npm run preview`
+
+Runs the build in the dist folder
+
+
+
+
+
+
+
+

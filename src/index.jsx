@@ -1,10 +1,27 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
+import { Component, StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import App from "./App.jsx";
+import Home from "./components/Home";
+import About from "./components/About";
+import Events from "./components/Events";
+import { createBrowserRouter, RouterProvider } from "react-router";
 
-createRoot(document.getElementById('root')).render(
+let router = createBrowserRouter([
+  {
+    path: "/",
+    Component: App,
+    children: [{ index: true, element: <Home />}, {path: "Events", element: <Events />}, {path: "about", element: <About /> }]
+  },
+  {
+    path: "/callback",
+    Component: App,
+    children: [{ index: true, element: <Home />},  {path: "Events", element: <Events />}, {path: "about", element: <About /> }]
+  },
+]);
+
+createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <App />
-  </StrictMode>,
-)
+    <RouterProvider router={router} />
+  </StrictMode>
+);

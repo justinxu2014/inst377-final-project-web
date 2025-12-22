@@ -17,6 +17,10 @@ let router = createBrowserRouter([
     path: "/callback",
     Component: App,
     children: [{ index: true, element: <Home />},  {path: "Events", element: <Events />}, {path: "about", element: <About /> }]
+  },{
+    path: "/events",
+    Component: App,
+    children: [{ index: true, element:  <Events />},  {path: "callback", element: <Events />}]
   },
 ]);
 

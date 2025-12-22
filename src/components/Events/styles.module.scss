@@ -3,7 +3,6 @@
   flex-direction: column;
   justify-content: center;
   padding: 3rem 1.5rem;
-  min-height: 75%;
 
   box-sizing: border-box;
 
@@ -123,6 +122,7 @@
     background: #333333;
     border-radius: 20px;
     margin: 0 20px;
+    overflow: scroll;
 
     .title {
       color: #E6E6E6;
@@ -131,7 +131,20 @@
       line-height: 1.25;
     }
     .eventCard {
+      display: block;
       margin: 20px 0;
+      overflow: scroll;
+    }
+    .artistRow {
+      display: flex;
+
+      img {
+        width: 150px;
+        border-radius: 10px;
+        margin-right: 10px
+    
+      }
+
     }
 
     a {

@@ -53,7 +53,3 @@ export const getCodeFromUrl = () => {
   let code = urlParams.get('code');
   return code;
 }
-
-export const getPlaylists = () => {
-
-}

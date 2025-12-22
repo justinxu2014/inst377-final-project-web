@@ -39,7 +39,6 @@ const Home = () => {
             </SplideSlide>
           </Splide>
         </div>
-
         <div className={styles.intro}>
           <div>
             Finding relevent events doesn't need to be difficult! Look for

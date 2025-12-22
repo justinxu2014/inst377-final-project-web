@@ -1,11 +1,13 @@
 import styles from "./styles.module.scss";
+import spotifyLogo from "../../assets/spotify.svg";
+import ticketmasterLogo from "../../assets/ticketmaster.svg";
 
 const Home = () => {
   return (
     <div className={styles.container}>
       <div className={styles.header}>
+        <h1>About Us</h1>
         <div className={styles.intro}>
-          <div className={styles.title}>About Us</div>
           <div>
             <p>
               This application allows you to keep in touch with your favorite
@@ -37,6 +39,10 @@ const Home = () => {
               on time.
             </p>
           </div>
+        </div>
+                 <div className={styles.logosContainer}>
+          <img src={spotifyLogo} />
+          <img src={ticketmasterLogo} />
         </div>
       </div>
       <div className={styles.loginContainer}>

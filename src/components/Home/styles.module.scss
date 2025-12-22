@@ -19,16 +19,17 @@
     .intro {
       background: #333333;
       padding: 40px;
-      border-radius: 20px;
     }
 
     .carousel {
       margin-bottom: 20px;
-
+      border-radius: 100px;
       img {
         width: 1000px;
         height: 500px;
+        border-radius: 10px;
       }
     }
   }
+
 }

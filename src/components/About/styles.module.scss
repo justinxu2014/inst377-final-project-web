@@ -15,6 +15,25 @@
     margin-right: auto;
     max-width: 50svw;
 
+    .logosContainer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 50px;
+
+       img {
+        width: 500px;
+        height: 250x;
+        margin-right: 20px;
+      }
+    }
+
+   
+
+    h1 {
+      text-align: center;
+    }
+
     .intro {
       background: #333333;
       padding: 40px;

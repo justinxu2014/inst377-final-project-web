@@ -10,7 +10,7 @@ const Home = () => {
     <div className={styles.container}>
       <div className={styles.header}>
         <h1 className={styles.title}>
-          Ticketify <span className={styles.accent}></span>
+          Ticketify
         </h1>
         <div className={styles.carousel}>
           <Splide
